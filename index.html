@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Schilderwerken Van Geldorp — Schilder regio Antwerpen</title>
+<meta name="description" content="Schilderwerken Van Geldorp: gevelschilderwerken, binnenschilderwerken en decoratieve technieken in regio Antwerpen. 10+ jaar ervaring, 150+ projecten. Vraag uw gratis offerte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1e3350;
+    --navy-deep:#152439;
+    --sky:#f3f6fa;
+    --paper:#fcfdfe;
+    --ochre:#e0a52e;
+    --ochre-deep:#bd8a1f;
+    --ink:#22293a;
+    --muted:#75809a;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;overflow-x:hidden}
+  h1,h2,h3,.serif{font-family:'Fraunces',serif}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+
+  .btn{display:inline-block;background:var(--ochre);color:var(--navy-deep);padding:1rem 2.2rem;border-radius:999px;font-weight:700;font-size:1rem;transition:transform .25s,box-shadow .25s,background .25s}
+  .btn:hover{background:var(--ochre-deep);color:#fff;transform:translateY(-2px);box-shadow:0 14px 30px -10px rgba(224,165,46,.55)}
+  .btn.ghost{background:transparent;border:1.5px solid rgba(255,255,255,.55);color:#fff}
+  .btn.ghost:hover{background:rgba(255,255,255,.12);box-shadow:none}
+
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.2rem 3rem;display:flex;align-items:center;justify-content:space-between;transition:background .3s,box-shadow .3s,padding .3s}
+  nav.solid{background:rgba(21,36,57,.96);backdrop-filter:blur(12px);padding:.8rem 3rem;box-shadow:0 6px 30px rgba(0,0,0,.25)}
+  .logo{font-family:'Fraunces',serif;font-weight:700;font-size:1.4rem;color:#fff}
+  .logo span{color:var(--ochre)}
+  .nav-links{display:flex;gap:2.4rem;font-size:.95rem;font-weight:500;color:#eef2f7}
+  .nav-links a{opacity:.85;transition:opacity .2s}
+  .nav-links a:hover{opacity:1}
+  .nav-cta{background:var(--ochre);color:var(--navy-deep);padding:.65rem 1.5rem;border-radius:999px;font-weight:700;font-size:.9rem}
+
+  .hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;
+    background:linear-gradient(rgba(15,25,40,.55),rgba(15,25,40,.8)),url('https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=2400&q=80') center/cover fixed,var(--navy-deep)}
+  .hero-inner{max-width:1050px;padding:8rem 2rem 6rem}
+  .hero .kicker{display:inline-block;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:.45rem 1.4rem;font-size:.85rem;letter-spacing:.22em;text-transform:uppercase;color:#f4e6c6;margin-bottom:2rem}
+  .hero h1{font-size:clamp(2.8rem,7vw,5.8rem);font-weight:700;line-height:1.05;margin-bottom:1.6rem}
+  .hero h1 em{font-style:italic;color:var(--ochre)}
+  .hero p{max-width:620px;margin:0 auto 2.8rem;color:#e8edf4;font-size:clamp(1.05rem,1.5vw,1.25rem)}
+  .hero-cta{display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap}
+
+  .marquee{background:var(--ochre);color:var(--navy-deep);overflow:hidden;white-space:nowrap;padding:1rem 0;font-family:'Fraunces',serif;font-weight:600;font-size:1.2rem}
+  .marquee-track{display:inline-block;animation:scroll 26s linear infinite}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .marquee span{margin:0 2rem}
+
+  section{padding:7rem 3rem}
+  .wrap{max-width:1400px;margin:0 auto}
+  .tag{color:var(--ochre-deep);font-weight:700;font-size:.85rem;letter-spacing:.22em;text-transform:uppercase}
+  .section-head{max-width:760px;margin:0 auto 4rem;text-align:center}
+  .section-head h2{font-size:clamp(2.2rem,4.5vw,3.4rem);color:var(--navy);margin:.7rem 0 1rem;line-height:1.1}
+  .section-head p{color:var(--muted);font-size:1.08rem}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:440px;gap:1.6rem}
+  .pcard{position:relative;border-radius:24px;overflow:hidden;display:flex;align-items:flex-end;color:#fff;background:var(--navy-deep)}
+  .pcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+  .pcard:hover img{transform:scale(1.07)}
+  .pcard::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,25,40,0) 35%,rgba(15,25,40,.9) 100%)}
+  .pcard .label{position:relative;z-index:2;padding:1.9rem}
+  .pcard h3{font-size:1.55rem;margin-bottom:.35rem}
+  .pcard p{font-size:.92rem;color:#dfe7f0;opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s}
+  .pcard:hover p{opacity:1;transform:translateY(0)}
+
+  .split{display:grid;grid-template-columns:1fr 1.1fr;gap:4rem;align-items:center;max-width:1400px;margin:0 auto}
+  .split .photo{border-radius:24px;overflow:hidden;min-height:480px;position:relative}
+  .split .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .split h2{font-size:clamp(2rem,4vw,3rem);color:var(--navy);margin:.7rem 0 1.2rem;line-height:1.12}
+  .split h2 em{font-style:italic;color:var(--ochre-deep)}
+  .split p{color:#4c5670;margin-bottom:1rem;font-size:1.05rem}
+  .checks{list-style:none;margin-top:1.4rem}
+  .checks li{padding-left:1.9rem;position:relative;margin-bottom:.7rem;font-weight:500}
+  .checks li::before{content:"✓";position:absolute;left:0;top:.1rem;width:1.3rem;height:1.3rem;background:var(--ochre);color:var(--navy-deep);border-radius:50%;font-size:.8rem;display:flex;align-items:center;justify-content:center;font-weight:700}
+
+  .quote{position:relative;min-height:60vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding:6rem 2rem;
+    background:linear-gradient(rgba(15,25,40,.68),rgba(15,25,40,.68)),url('https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=2400&q=80') center/cover fixed,var(--navy-deep)}
+  .quote h2{font-size:clamp(2rem,4.5vw,3.8rem);font-weight:600;max-width:960px;line-height:1.15}
+  .quote h2 em{font-style:italic;color:var(--ochre)}
+  .quote .sub{margin-top:1.4rem;color:#e8dfc8;font-size:1.1rem}
+
+  .stats{background:var(--sky)}
+  .stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;text-align:center;max-width:1100px;margin:0 auto}
+  .stat .big{font-family:'Fraunces',serif;font-size:clamp(2.6rem,5vw,4.2rem);font-weight:700;color:var(--navy)}
+  .stat .big span{color:var(--ochre-deep)}
+  .stat p{color:var(--muted);font-weight:500;margin-top:.3rem}
+
+  .contact{background:var(--navy-deep);color:#e8edf4}
+  .contact .inner{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:1.15fr 1fr;gap:4rem;align-items:start}
+  .contact h2{font-size:clamp(2.2rem,4.5vw,3.4rem);color:#fff;line-height:1.1;margin:.7rem 0 1.2rem}
+  .contact h2 em{font-style:italic;color:var(--ochre)}
+  .contact p.lead{color:#c3cddc;font-size:1.08rem;margin-bottom:2rem;max-width:520px}
+  .ccard{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:1.5rem 2rem;display:flex;gap:1.2rem;align-items:flex-start;margin-bottom:1.2rem}
+  .ccard .icon{font-size:1.5rem}
+  .ccard h3{color:#fff;font-size:1.05rem;margin-bottom:.2rem}
+  .ccard p{font-size:.95rem;color:#c3cddc}
+  .ccard a{color:var(--ochre);font-weight:600}
+  .promise{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:2rem}
+  .promise h3{color:#fff;font-size:1.2rem;margin-bottom:1rem;font-family:'Fraunces',serif}
+  .promise ul{list-style:none}
+  .promise li{padding:.6rem 0 .6rem 1.9rem;position:relative;color:#c3cddc;border-bottom:1px solid rgba(255,255,255,.08)}
+  .promise li::before{content:"✓";position:absolute;left:0;top:.7rem;width:1.2rem;height:1.2rem;background:var(--ochre);color:var(--navy-deep);border-radius:50%;font-size:.75rem;display:flex;align-items:center;justify-content:center;font-weight:700}
+
+  footer{background:#0e1828;color:#8b97ad;padding:2.6rem 3rem;text-align:center;font-size:.9rem}
+  footer .logo{font-size:1.3rem;margin-bottom:.6rem;color:#fff}
+  footer .fine{margin-top:1rem;font-size:.78rem;color:#5d6b83}
+
+  .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.on{opacity:1;transform:none}
+
+  @media(max-width:1000px){
+    nav{padding:1rem 1.4rem}
+    nav.solid{padding:.8rem 1.4rem}
+    .nav-links{display:none}
+    section{padding:4.5rem 1.4rem}
+    .cards{grid-template-columns:1fr;grid-auto-rows:320px}
+    .split{grid-template-columns:1fr}
+    .stats-grid{grid-template-columns:1fr}
+    .contact .inner{grid-template-columns:1fr}
+    .hero,.quote{background-attachment:scroll}
+  }
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="logo">Van&nbsp;Geldorp<span>.</span></div>
+  <div class="nav-links">
+    <a href="#diensten">Diensten</a>
+    <a href="#over">Over ons</a>
+    <a href="#contact">Gratis offerte</a>
+  </div>
+  <a class="nav-cta" href="tel:+32492784423">Bel voor een offerte</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="kicker">Schilderwerken · Regio Antwerpen</span>
+    <h1>Vakwerk dat u <em>ziet</em>, van gevel tot interieur.</h1>
+    <p>Gevelschilderwerken, binnenafwerking en decoratieve technieken — met meer dan 10 jaar ervaring en de beste producten op de markt. Transparant, professioneel en op maat van uw wensen.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#contact">Vraag uw gratis offerte</a>
+      <a class="btn ghost" href="tel:+32492784423">Bel +32 492 78 44 23</a>
+    </div>
+  </div>
+</header>
+
+<div class="marquee"><div class="marquee-track">
+  <span>Gevelschilderwerken</span><span>·</span><span>Binnenschilderwerken</span><span>·</span><span>Decoratieve technieken</span><span>·</span><span>Spuitschilderwerk</span><span>·</span><span>Advies op maat</span><span>·</span>
+  <span>Gevelschilderwerken</span><span>·</span><span>Binnenschilderwerken</span><span>·</span><span>Decoratieve technieken</span><span>·</span><span>Spuitschilderwerk</span><span>·</span><span>Advies op maat</span><span>·</span>
+</div></div>
+
+<section id="diensten">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag">Onze diensten</span>
+      <h2>Klein of groot — altijd met dezelfde zorg</h2>
+      <p>Van een enkele kamer tot een volledige gevel: we werken steeds met de beste producten om de duurzaamheid en uitstraling van het eindresultaat te garanderen.</p>
+    </div>
+    <div class="cards">
+      <div class="pcard reveal">
+        <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=1200&q=80" alt="Gevelschilderwerken" loading="lazy">
+        <div class="label"><h3>Gevelschilderwerken</h3><p>Gevels schilderen of kaleien, houten schrijnwerk oliën, beitsen of lakken. Ook ijzerwerk en harde pvc schilderen we perfect mee.</p></div>
+      </div>
+      <div class="pcard reveal">
+        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&q=80" alt="Binnenschilderwerken" loading="lazy">
+        <div class="label"><h3>Binnenschilderwerken</h3><p>Klassiek schilderwerk en decoratieve technieken voor woning, bureau of handelspand. Spuitschilderwerk op grote oppervlakken is één van onze specialiteiten.</p></div>
+      </div>
+      <div class="pcard reveal">
+        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1200&q=80" alt="Advies op maat" loading="lazy">
+        <div class="label"><h3>Advies op maat</h3><p>Samen stalen en kleuren bekijken voor de juiste sfeer in uw interieur. Ook voor andere verbouwingen brengen we u in contact met betrouwbare vakmensen.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="over" style="padding-top:2rem">
+  <div class="split">
+    <div class="photo reveal"><img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=1400&q=80" alt="Schilderwerken Van Geldorp" loading="lazy"></div>
+    <div class="reveal">
+      <span class="tag">Over ons</span>
+      <h2>Een jong bedrijf met <em>meer dan 10 jaar</em> vakmanschap</h2>
+      <p>Schilderwerken Van Geldorp legt de focus op klanttevredenheid en streeft naar perfectie bij elk project — klein of groot. Met ruim tien jaar ervaring in schilder- en decoratiewerken in en rond Antwerpen krijgt u eerlijk en professioneel advies, op maat van uw wensen.</p>
+      <p>Transparantie en het nakomen van afspraken staan centraal. We zijn actief in Antwerpen en de wijde omgeving.</p>
+      <ul class="checks">
+        <li>Enkel de beste producten op de markt</li>
+        <li>Eerlijk advies, transparante afspraken</li>
+        <li>Duurzaam en verzorgd eindresultaat</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="quote">
+  <div>
+    <h2>“Perfectie als doel — bij elk project, <em>klein of groot</em>.”</h2>
+    <p class="sub">Schilderwerken Van Geldorp · Regio Antwerpen</p>
+  </div>
+</div>
+
+<section class="stats">
+  <div class="stats-grid">
+    <div class="stat reveal"><div class="big">10<span>+</span></div><p>jaar ervaring met schilderwerken</p></div>
+    <div class="stat reveal"><div class="big">150<span>+</span></div><p>gerealiseerde projecten in Antwerpen en omstreken</p></div>
+    <div class="stat reveal"><div class="big">100<span>%</span></div><p>tevredenheid gegarandeerd</p></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="inner">
+    <div class="reveal">
+      <span class="tag">Gratis offerte</span>
+      <h2>Plannen met uw gevel <em>of interieur?</em></h2>
+      <p class="lead">Bel of mail voor een vrijblijvende offerte — we bekijken uw project graag ter plaatse en denken met u mee.</p>
+      <div class="ccard"><div class="icon">📞</div><div><h3>Telefoon</h3><p><a href="tel:+32492784423">+32 492 78 44 23</a></p></div></div>
+      <div class="ccard"><div class="icon">✉️</div><div><h3>E-mail</h3><p><a href="mailto:schildervangeldorp@gmail.com">schildervangeldorp@gmail.com</a></p></div></div>
+      <div class="ccard"><div class="icon">📍</div><div><h3>Adres</h3><p>Ruggeveldlaan 802, 2100 Deurne (Antwerpen)<br>Actief in heel de regio Antwerpen</p></div></div>
+    </div>
+    <div class="promise reveal">
+      <h3>Waarom kiezen voor Van Geldorp?</h3>
+      <ul>
+        <li>Gratis en vrijblijvende offerte</li>
+        <li>Eén aanspreekpunt van begin tot einde</li>
+        <li>Beste producten voor een duurzaam resultaat</li>
+        <li>Afspraken die worden nagekomen</li>
+        <li>Netwerk van betrouwbare aannemers voor andere werken</li>
+      </ul>
+      <div style="margin-top:1.6rem"><a class="btn" href="mailto:schildervangeldorp@gmail.com?subject=Offerteaanvraag%20schilderwerken" style="width:100%;text-align:center">Vraag uw gratis offerte</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="logo serif">Van&nbsp;Geldorp<span style="color:var(--ochre)">.</span></div>
+  <p>Gevelschilderwerken · Binnenschilderwerken · Decoratieve technieken · Advies op maat</p>
+  <p class="fine">© Schilderwerken Van Geldorp — Deurne, Antwerpen · Conceptvoorstel webdesign (demo)</p>
+</footer>
+
+<script>
+  const nav=document.getElementById('nav');
+  addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>60),{passive:true});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
